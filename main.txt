@@ -1,5 +1,6 @@
 -- =====================================================================
--- Animal ESP v0.19 (Matcha LuaVM + native UI Binding)
+-- THIS IS FULLY MADE BY CODEX
+-- Realistic Hunting ESP v1.0 (Matcha LuaVM + native UI Binding)
 -- Labels direct animal Models/BaseParts under Workspace.Animals with
 -- name, distance, and the Grade attribute.
 -- =====================================================================
