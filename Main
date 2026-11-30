@@ -9,7 +9,7 @@ if _G.AnimalESP_Stop then pcall(_G.AnimalESP_Stop) end
 local CONFIG = {
     SyncInterval = 3.0,
     MissingAnimalGrace = 4.0,
-    DefaultUpdateHz = 20,
+    DefaultUpdateHz = 240,
     AnimalsPerUpdate = 3, -- bound per-cycle work to avoid spikes with many animals
     GradeRefreshInterval = 4.0,
     SettingsRefreshInterval = 0.5,
